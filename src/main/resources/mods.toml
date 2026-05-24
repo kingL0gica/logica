@@ -1,0 +1,11 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="autotrade"
+version="1.0.0"
+displayName="AutoTrade"
+description='''
+Автотрейд з жителями: золото, без переплати, авто-крафт блоків.
+'''
